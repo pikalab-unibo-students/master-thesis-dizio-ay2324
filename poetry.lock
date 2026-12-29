@@ -2820,14 +2820,14 @@ files = [
 
 [[package]]
 name = "openml"
-version = "0.15.1"
+version = "0.15.2"
 description = "Python API for OpenML"
 optional = false
 python-versions = ">=3.8"
 groups = ["dev"]
 files = [
-    {file = "openml-0.15.1-py3-none-any.whl", hash = "sha256:14d25afb7a3007a70da26b0d1f46cf93df6f5784c31dd76d6a415066c6051961"},
-    {file = "openml-0.15.1.tar.gz", hash = "sha256:58ae3840b6ea736bb6c69bcbb30d587b817f64db070dc691adb9e09b99018816"},
+    {file = "openml-0.15.2-py3-none-any.whl", hash = "sha256:f246925d69e44f935e898af9fbb9d6cb5998c5867b204ed1b2b8f8aca46aac52"},
+    {file = "openml-0.15.2.tar.gz", hash = "sha256:22e196b5f3278ee7517cde700af0ed38879d55c16be5dbdc14d1d56781797659"},
 ]
 
 [package.dependencies]
